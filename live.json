@@ -2,23 +2,7 @@
  "spider": "",
  "lives": [
   {
-   "name": "IPTV-国内(央视/卫视/地方)",
-   "type": 0,
-   "url": "https://fastly.jsdelivr.net/gh/zxm221/first_1@master/iptv_cn.m3u",
-   "epg": "http://epg.51zmt.top:8000/api/diyp/",
-   "ua": "",
-   "playerType": 0
-  },
-  {
-   "name": "IPTV-国际(新闻/体育/电影等)",
-   "type": 0,
-   "url": "https://fastly.jsdelivr.net/gh/zxm221/first_1@master/iptv_intl.m3u",
-   "epg": "http://epg.51zmt.top:8000/api/diyp/",
-   "ua": "",
-   "playerType": 0
-  },
-  {
-   "name": "IPTV-全部(备用线路)",
+   "name": "clbug-IPTV(活源+去重)",
    "type": 0,
    "url": "https://cdn.jsdelivr.net/gh/zxm221/first_1@master/iptv_live.m3u",
    "epg": "http://epg.51zmt.top:8000/api/diyp/",
