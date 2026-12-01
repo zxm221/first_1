@@ -1,7 +1,7 @@
 {
  "urls": [
   {
-   "name": "直播",
+   "name": "mpimg大合集",
    "url": "https://mpimg.cn/text.php?hash=aeada10283cf466c508e6b05b5a11719"
   },
   {
@@ -21,7 +21,7 @@
    "url": "https://6800.kstore.vip/fish.json"
   },
   {
-   "name": "2",
+   "name": "夫雷gitee",
    "url": "https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json"
   },
   {
@@ -37,19 +37,15 @@
    "url": "https://9280.kstore.space/wex.json"
   },
   {
-   "name": "1",
+   "name": "王二小AI",
    "url": "https://9280.kstore.vip/aiwex.json"
-  },
-  {
-   "name": "https://9280.kstore.space/wex.json",
-   "url": "https://9280.kstore.space/wex.json"
   },
   {
    "name": "软件",
    "url": "http://47.96.82.41:5188/api.json"
   },
   {
-   "name": "https://clun.top/fun.json",
+   "name": "clun",
    "url": "https://clun.top/fun.json"
   },
   {
@@ -57,7 +53,7 @@
    "url": "https://9763.kstore.vip/aowu.json"
   },
   {
-   "name": "apple",
+   "name": "catcr",
    "url": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json"
   },
   {
@@ -65,7 +61,7 @@
    "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
   },
   {
-   "name": "御制(无采集)-加速",
+   "name": "御制无采集",
    "url": "https://yqx.imgos.cn/yqx/tv/yqx2.json"
   },
   {
@@ -73,11 +69,11 @@
    "url": "https://jinenge.us.kg/app/tvbox/tvbox.json"
   },
   {
-   "name": "5",
+   "name": "tly824",
    "url": "https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json"
   },
   {
-   "name": "1",
+   "name": "8.138.7.223",
    "url": "http://8.138.7.223/tv.txt"
   },
   {
@@ -85,19 +81,23 @@
    "url": "https://qist.wyfc.qzz.io/fty.json"
   },
   {
-   "name": "https://www.ls660.com/TV/feimao.json",
+   "name": "肥猫",
    "url": "https://www.ls660.com/TV/feimao.json"
   },
   {
-   "name": "我",
+   "name": "dxawi",
    "url": "https://dxawi.github.io/0/0.json"
   },
   {
-   "name": "我的",
+   "name": "lushunming",
+   "url": "https://android.lushunming.qzz.io/json/index.json"
+  },
+  {
+   "name": "CatVod",
    "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
   },
   {
-   "name": "我的",
+   "name": "bin1site1",
    "url": "https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json"
   },
   {
@@ -105,27 +105,27 @@
    "url": "https://tv.203511.xyz/0821.json"
   },
   {
-   "name": "二月红接口",
+   "name": "二月红",
    "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json"
   },
   {
-   "name": "【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】",
+   "name": "影视仓8888",
    "url": "http://124.223.214.31:16/8888"
   },
   {
-   "name": "123",
+   "name": "软件玫瑰",
    "url": "http://47.96.82.41:5188/rose/18/xgg.json"
   },
   {
-   "name": "111",
+   "name": "wwb521直播",
    "url": "https://raw.githubusercontent.com/wwb521/live/refs/heads/main/video.json"
   },
   {
-   "name": "my interface",
+   "name": "8号站",
    "url": "http://124.223.214.31:8/api.json"
   },
   {
-   "name": "ok",
+   "name": "gist-ph7368",
    "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt"
   }
  ]

@@ -38,3 +38,11 @@ jobs:
             git commit -m "chore: auto update tvbox sources $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
           fi
+
+      - name: Purge jsDelivr cache
+        run: |
+          for f in tvbox.json tvbox.txt live.json iptv_live.m3u iptv_cn.m3u iptv_intl.m3u iptv.m3u; do
+            echo "purge $f"
+            curl -s -m 30 "https://purge.jsdelivr.net/gh/zxm221/first_1@master/$f" || true
+            echo ""
+          done
