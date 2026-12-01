@@ -4,7 +4,7 @@ import json, urllib.request, sys
 from concurrent.futures import ThreadPoolExecutor
 
 sys.stdout.reconfigure(encoding="utf-8")
-URL = "https://cdn.jsdelivr.net/gh/zxm221/first_1@a98590c/tvbox.json"
+URL = "https://raw.githubusercontent.com/zxm221/first_1/master/tvbox.json"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
 cfg = json.loads(urllib.request.urlopen(urllib.request.Request(URL, headers=UA), timeout=30).read())
