@@ -66,17 +66,41 @@ def clean(rows):
     return out
 
 
-def check_one(item):
-    """调用源站自带检测接口，标记可达性（单条失败不影响整体）"""
+def validate_config(item):
+    """真正抓取该地址并解析，确认是可用 TVBox 配置（含非空 sites 或 spider）
+
+    源站自带的 check_url 只判断域名能否访问，大量失效源能通过却也导不进去，
+    因此这里改为直接解析内容：JSON 须含非空 sites；TXT 须内含 sites 字段。
+    """
+    item.setdefault("sites", 0)
+    item["ok"] = False
     try:
-        data = urllib.parse.urlencode({"action": "check_url", "url": item["url"]}).encode()
-        req = urllib.request.Request(SOURCE_URL, data=data, method="POST",
-                                     headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            body = resp.read().decode("utf-8", "ignore")
-        item["ok"] = json.loads(body).get("status") == "ok"
+        req = urllib.request.Request(item["url"], headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            raw = resp.read(800000).decode("utf-8", "ignore")
     except Exception:  # noqa: BLE001
-        item["ok"] = False
+        return item
+
+    cfg = None
+    try:
+        cfg = json.loads(raw)
+    except Exception:  # noqa: BLE001
+        # 兼容 txt 里塞 JSON 的情况：截取首个 { 到末尾 }
+        a, b = raw.find("{"), raw.rfind("}")
+        if a >= 0 and b > a:
+            try:
+                cfg = json.loads(raw[a:b + 1])
+            except Exception:  # noqa: BLE001
+                cfg = None
+
+    if isinstance(cfg, dict):
+        sites = cfg.get("sites")
+        if isinstance(sites, list) and sites:
+            item["sites"] = len(sites)
+            item["ok"] = True
+        elif not sites and cfg.get("spider"):
+            item["sites"] = 0
+            item["ok"] = True
     return item
 
 
@@ -106,13 +130,15 @@ def main():
 
     ok_items = rows
     if not args.no_check:
-        print("[2/3] checking reachability ...")
-        with ThreadPoolExecutor(max_workers=6) as ex:
-            futs = [ex.submit(check_one, r) for r in rows]
+        print("[2/3] validating configs (parse sites) ...")
+        with ThreadPoolExecutor(max_workers=12) as ex:
+            futs = [ex.submit(validate_config, r) for r in rows]
             for f in as_completed(futs):
                 f.result()  # 异常已在内部吞掉
         ok_items = [r for r in rows if r.get("ok")]
-        print("      reachable %d / %d" % (len(ok_items), len(rows)))
+        # 站点多的排前面，方便 TVBox 里优先看到内容全的源
+        ok_items.sort(key=lambda r: -r.get("sites", 0))
+        print("      valid %d / %d" % (len(ok_items), len(rows)))
 
     print("[3/3] writing files to %s" % args.out)
     n_all = dump(rows, "_all", args.out)
@@ -120,7 +146,7 @@ def main():
 
     ts = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
     with open("%s/update.log" % args.out, "a", encoding="utf-8") as f:
-        f.write("%s  total=%d  reachable=%d\n" % (ts, n_all, n_ok))
+        f.write("%s  total=%d  valid=%d\n" % (ts, n_all, n_ok))
 
     print("done. tvbox_all.json=%d  tvbox.json=%d" % (n_all, n_ok))
 
