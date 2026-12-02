@@ -57,6 +57,10 @@
    "url": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json"
   },
   {
+   "name": "d",
+   "url": "https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json"
+  },
+  {
    "name": "noimank",
    "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
   },
@@ -89,12 +93,12 @@
    "url": "https://dxawi.github.io/0/0.json"
   },
   {
-   "name": "lushunming",
-   "url": "https://android.lushunming.qzz.io/json/index.json"
-  },
-  {
    "name": "CatVod",
    "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
+  },
+  {
+   "name": "lushunming",
+   "url": "https://android.lushunming.qzz.io/json/index.json"
   },
   {
    "name": "bin1site1",

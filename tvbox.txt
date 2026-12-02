@@ -12,6 +12,7 @@ vv|https://qist.wyfc.qzz.io/jsm.json
 clun|https://clun.top/fun.json
 大嗷呜|https://9763.kstore.vip/aowu.json
 catcr|https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json
+d|https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json
 noimank|https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json
 御制无采集|https://yqx.imgos.cn/yqx/tv/yqx2.json
 tvbox放飞|https://jinenge.us.kg/app/tvbox/tvbox.json
@@ -20,8 +21,8 @@ tly824|https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json
 饭太硬|https://qist.wyfc.qzz.io/fty.json
 肥猫|https://www.ls660.com/TV/feimao.json
 dxawi|https://dxawi.github.io/0/0.json
-lushunming|https://android.lushunming.qzz.io/json/index.json
 CatVod|https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
+lushunming|https://android.lushunming.qzz.io/json/index.json
 bin1site1|https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json
 荐片|https://tv.203511.xyz/0821.json
 二月红|https://700sjro44343.vicp.fun/eggp/0211/tv.json
