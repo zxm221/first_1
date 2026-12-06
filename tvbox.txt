@@ -3,11 +3,11 @@ vv|https://qist.wyfc.qzz.io/jsm.json
 潇洒|https://qist.wyfc.qzz.io/xiaosa/api.json
 金鹰|http://550.3vcn.work/wdjyys.json
 摸鱼儿|https://6800.kstore.vip/fish.json
+夫雷gitee|https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json
 王二小|https://9280.kstore.vip/newwex.json
 牛二|https://9280.kstore.space/newwex.json
 牛儿|https://9280.kstore.space/wex.json
 王二小AI|https://9280.kstore.vip/aiwex.json
-夫雷gitee|https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json
 软件|http://47.96.82.41:5188/api.json
 clun|https://clun.top/fun.json
 大嗷呜|https://9763.kstore.vip/aowu.json
