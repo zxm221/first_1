@@ -2,8 +2,8 @@ mpimg大合集|https://mpimg.cn/text.php?hash=aeada10283cf466c508e6b05b5a11719
 vv|https://qist.wyfc.qzz.io/jsm.json
 潇洒|https://qist.wyfc.qzz.io/xiaosa/api.json
 金鹰|http://550.3vcn.work/wdjyys.json
-摸鱼儿|https://6800.kstore.vip/fish.json
 夫雷gitee|https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json
+摸鱼儿|https://6800.kstore.vip/fish.json
 王二小|https://9280.kstore.vip/newwex.json
 牛二|https://9280.kstore.space/newwex.json
 牛儿|https://9280.kstore.space/wex.json
@@ -26,6 +26,7 @@ lushunming|https://android.lushunming.qzz.io/json/index.json
 bin1site1|https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json
 荐片|https://tv.203511.xyz/0821.json
 二月红|https://700sjro44343.vicp.fun/eggp/0211/tv.json
+影视仓8888|http://124.223.214.31:16/8888
 软件玫瑰|http://47.96.82.41:5188/rose/18/xgg.json
 wwb521直播|https://raw.githubusercontent.com/wwb521/live/refs/heads/main/video.json
 8号站|http://124.223.214.31:8/api.json
