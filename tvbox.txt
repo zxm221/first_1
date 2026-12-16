@@ -10,7 +10,6 @@ vv|https://qist.wyfc.qzz.io/jsm.json
 王二小AI|https://9280.kstore.vip/aiwex.json
 软件|http://47.96.82.41:5188/api.json
 大嗷呜|https://9763.kstore.vip/aowu.json
-clun|https://clun.top/fun.json
 catcr|https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json
 d|https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json
 noimank|https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json
