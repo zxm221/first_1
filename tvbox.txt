@@ -20,8 +20,8 @@ tly824|https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json
 8.138.7.223|http://8.138.7.223/tv.txt
 饭太硬|https://qist.wyfc.qzz.io/fty.json
 肥猫|https://www.ls660.com/TV/feimao.json
-dxawi|https://dxawi.github.io/0/0.json
 CatVod|https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
+dxawi|https://dxawi.github.io/0/0.json
 lushunming|https://android.lushunming.qzz.io/json/index.json
 bin1site1|https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json
 荐片|https://tv.203511.xyz/0821.json
