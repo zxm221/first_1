@@ -8,11 +8,14 @@ vv|https://qist.wyfc.qzz.io/jsm.json
 牛二|https://9280.kstore.space/newwex.json
 牛儿|https://9280.kstore.space/wex.json
 王二小AI|https://9280.kstore.vip/aiwex.json
-软件|http://47.96.82.41:5188/api.json
 大嗷呜|https://9763.kstore.vip/aowu.json
 clun|https://clun.top/fun.json
 catcr|https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json
 d|https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json
+8号站|http://124.223.214.31:8/api.json
+软件|http://47.96.82.41:5188/api.json
+影视仓8888|http://124.223.214.31:16/8888
+软件玫瑰|http://47.96.82.41:5188/rose/18/xgg.json
 noimank|https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json
 御制无采集|https://yqx.imgos.cn/yqx/tv/yqx2.json
 tvbox放飞|https://jinenge.us.kg/app/tvbox/tvbox.json
@@ -25,8 +28,5 @@ lushunming|https://android.lushunming.qzz.io/json/index.json
 bin1site1|https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json
 荐片|https://tv.203511.xyz/0821.json
 二月红|https://700sjro44343.vicp.fun/eggp/0211/tv.json
-影视仓8888|http://124.223.214.31:16/8888
-软件玫瑰|http://47.96.82.41:5188/rose/18/xgg.json
 wwb521直播|https://raw.githubusercontent.com/wwb521/live/refs/heads/main/video.json
-8号站|http://124.223.214.31:8/api.json
 gist-ph7368|https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt

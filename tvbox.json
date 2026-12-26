@@ -41,10 +41,6 @@
    "url": "https://9280.kstore.vip/aiwex.json"
   },
   {
-   "name": "软件",
-   "url": "http://47.96.82.41:5188/api.json"
-  },
-  {
    "name": "大嗷呜",
    "url": "https://9763.kstore.vip/aowu.json"
   },
@@ -59,6 +55,22 @@
   {
    "name": "d",
    "url": "https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json"
+  },
+  {
+   "name": "8号站",
+   "url": "http://124.223.214.31:8/api.json"
+  },
+  {
+   "name": "软件",
+   "url": "http://47.96.82.41:5188/api.json"
+  },
+  {
+   "name": "影视仓8888",
+   "url": "http://124.223.214.31:16/8888"
+  },
+  {
+   "name": "软件玫瑰",
+   "url": "http://47.96.82.41:5188/rose/18/xgg.json"
   },
   {
    "name": "noimank",
@@ -109,20 +121,8 @@
    "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json"
   },
   {
-   "name": "影视仓8888",
-   "url": "http://124.223.214.31:16/8888"
-  },
-  {
-   "name": "软件玫瑰",
-   "url": "http://47.96.82.41:5188/rose/18/xgg.json"
-  },
-  {
    "name": "wwb521直播",
    "url": "https://raw.githubusercontent.com/wwb521/live/refs/heads/main/video.json"
-  },
-  {
-   "name": "8号站",
-   "url": "http://124.223.214.31:8/api.json"
   },
   {
    "name": "gist-ph7368",
