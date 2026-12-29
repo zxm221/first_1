@@ -17,7 +17,6 @@ d|https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json
 影视仓8888|http://124.223.214.31:16/8888
 软件玫瑰|http://47.96.82.41:5188/rose/18/xgg.json
 noimank|https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json
-御制无采集|https://yqx.imgos.cn/yqx/tv/yqx2.json
 tvbox放飞|https://jinenge.us.kg/app/tvbox/tvbox.json
 tly824|https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json
 8.138.7.223|http://8.138.7.223/tv.txt
